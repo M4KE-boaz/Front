@@ -25,7 +25,7 @@
         min-height: 100vh;
         display: flex;
         flex-direction: column;
-        background: linear-gradient(165deg, #f1ecfd 0%, #ebe5fb 55%, var(--mist-deep) 100%);
+        background: #f8eef7;   /* 연한 핑크 라일락 단색 (가독성을 위해 그라데이션 제거) */
     }
 
     /* =========================================================
@@ -33,6 +33,7 @@
        스크롤해도 따라오도록 화면에 고정
        ========================================================= */
     .page-bg {
+        display: none;   /* 배경 번짐 사용 안 함 */
         position: fixed;
         inset: 0;
         z-index: 0;
