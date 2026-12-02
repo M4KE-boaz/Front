@@ -1,10 +1,20 @@
 {
+  "startUrl": "http://127.0.0.1:8000/m4ker_startpage.html",
   "url": "http://127.0.0.1:8000/m4ker_input_v3.html",
   "image": "../products/short_boots.png",
   "typed": "차가운 햇살 아래 눈 덮인 겨울 야외, 새하얀 눈 위의 스웨이드 부츠",
   "cps": 6,
   "styleCard": 1,
-  "pick": null,
+  "pick": 1,
   "adapterScale": 0.35,
-  "out": "../out/06-boots-snow-nature-ko.mp4"
+  "out": "../out/06-boots-snow-nature-ko.mp4",
+  "width": 1920,
+  "height": 1320,
+  "showSettings": true,
+  "speed": 1.5,
+  "settingsHoldMs": 3500,
+  "settingsNote": "참고 강도 0.35: 실험에서 제품 보존과 스타일 반영의 균형이 가장 좋았던 값",
+  "pickCaption": "참고 사진을 바꾸면 배경이 달라짐",
+  "pickHoldMs": 6500,
+  "spotlight": true
 }
