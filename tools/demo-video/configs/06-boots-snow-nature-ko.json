@@ -1,0 +1,10 @@
+{
+  "url": "http://127.0.0.1:8000/m4ker_input_v3.html",
+  "image": "../products/short_boots.png",
+  "typed": "차가운 햇살 아래 눈 덮인 겨울 야외, 새하얀 눈 위의 스웨이드 부츠",
+  "cps": 6,
+  "styleCard": 1,
+  "pick": null,
+  "adapterScale": 0.35,
+  "out": "../out/06-boots-snow-nature-ko.mp4"
+}

@@ -193,7 +193,7 @@ async function record(cfg) {
     // 2) 프롬프트 타이핑
     await step('원하는 분위기를 적어요');
     await click('#prompt', { dy: -30 });
-    await type(cfg.typed);
+    await type(cfg.typed, cfg.cps ?? 16);
     await sleep(600);
 
     // 3) 예시 스타일 카드 (선택)
