@@ -107,12 +107,12 @@ node tools/demo-video/record.mjs tools/demo-video/configs/mock-smoke.json
 
 ## 4. 실제 영상 (GPU 서버)
 
-**접속 주의:** GPU 서버 주소·계정은 공개 저장소에 적지 않는다. 비공개 CLIP-AdStyle 저장소의 `docs/DEMO_OPERATIONS.md`에 있고, 아래에서는 `GPU=계정@주소`로 쓴다. 이 서버는 하루 3번 로그인에 실패하면 IP를 영구 차단한다(fail2ban). 비밀번호는 `Clip Adstyle/.env`의 `SSH_PASSWORD`에 있다. 한 번에 정확히 입력하고, 실패하면 반복하지 않는다. 연결 하나를 만들어 계속 재사용한다(ControlMaster).
+**접속 주의:** GPU 서버 주소·계정·인증 정보는 공개 저장소에 적지 않고 팀 내부에서 공유한다. 아래에서는 `GPU=계정@주소`로 쓴다. 로그인 실패가 반복되면 접속이 차단될 수 있으니 한 번에 정확히 입력하고, 실패하면 반복하지 않는다. 연결 하나를 만들어 계속 재사용한다(ControlMaster).
 
 ```bash
-GPU=계정@주소   # DEMO_OPERATIONS.md 참고
+GPU=계정@주소   # 팀 내부 공유 정보
 
-# 1) 접속 + 8000 포트 연결 (비밀번호 1회). 이후 명령은 이 연결을 재사용
+# 1) 접속 + 8000 포트 연결 (로그인 1회). 이후 명령은 이 연결을 재사용
 ssh -o NumberOfPasswordPrompts=1 -o ControlMaster=yes -o ControlPath=/tmp/adst-cm \
     -o ControlPersist=1h -fN -L 8000:127.0.0.1:8000 "$GPU"
 
