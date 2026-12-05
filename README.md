@@ -1,6 +1,6 @@
 # Front
 
-m4ker 웹 화면 (BOAZ 미니프로젝트 4조). 정적 HTML/CSS/JS이며, 검색·생성은 [CLIP-AdStyle](https://github.com/M4KE-boaz/CLIP-AdStyle) 백엔드(`server.py`)가 담당합니다.
+m4ker 웹 화면 (BOAZ 미니프로젝트 4조). 정적 HTML/CSS/JS이며, 검색·생성은 [CLIP-AdStyle](https://github.com/M4KE-boaz/CLIP-AdStyle-public) 백엔드(`server.py`)가 담당합니다.
 
 | 파일 | 역할 |
 |---|---|
@@ -18,7 +18,7 @@ m4ker 웹 화면 (BOAZ 미니프로젝트 4조). 정적 HTML/CSS/JS이며, 검�
 
 ```bash
 git clone https://github.com/M4KE-boaz/Front.git
-git clone https://github.com/M4KE-boaz/CLIP-AdStyle.git   # 데모·API 모두 main에 있음
+git clone https://github.com/M4KE-boaz/CLIP-AdStyle-public.git CLIP-AdStyle   # 데모·API 모두 main에 있음
 cd CLIP-AdStyle
 
 # 모델 없이 화면 흐름만 확인 (진단 모드, AI 생성 결과 아님)
@@ -47,4 +47,4 @@ Front만 따로 띄워도 됩니다 (VS Code Live Server 등). 화면은 서버�
 세부 설정의 `기존 설정` / `개선 후보 설정` 버튼으로 제품 크기·위치·참고 강도와
 가장자리·프롬프트 보강을 전환할 수 있습니다. 후보는 text-only GPU 비교를 진행한 값이며 최적값으로 확정하지 않았습니다.
 가장자리/프롬프트 보강에는 11/17 변경분이 반영된 백엔드가 필요합니다.
-API 및 격자 실험 사용법은 [생성 비교 사용법](https://github.com/M4KE-boaz/CLIP-AdStyle/blob/main/docs/GENERATION_FEEDBACK.md)를 참고하세요.
+API 및 격자 실험 사용법은 [생성 비교 사용법](https://github.com/M4KE-boaz/CLIP-AdStyle-public/blob/main/docs/GENERATION_FEEDBACK.md)를 참고하세요.
